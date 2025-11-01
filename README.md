@@ -1,3 +1,6 @@
+> [!NOTE]
+> This is fluff layer for [hyprkiss](https://github.com/nerdwave-nick/hyprkiss)
+
 # 1 essentials
 
 - bluetooth config frontend (blueberry)
